@@ -1,14 +1,3 @@
-proxy-providers:
-  ai_bonding:
-    type: http
-    url: "https://sub-m.2024go.com/feed/52d06cf2bd89e52133c4d9f9262f68d1"
-    interval: 86400
-    path: ./ai_bonding.yaml
-    health-check:
-      enable: true
-      url: http://www.gstatic.com/generate_204
-      interval: 300
-
 rule-providers:
   LocalAreaNetwork:
     url: https://ghfast.top/https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/LocalAreaNetwork.list
