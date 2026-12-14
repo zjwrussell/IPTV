@@ -52,6 +52,14 @@ http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236251/index.m3u8
 http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236262/index.m3u8
 #EXTINF:-1 group-title=国内频道,安徽卫视
 http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236177/index.m3u8
+#EXTINF:-1 group-title=国内频道,安徽经济生活
+http://183.164.36.156:4022/rtp/238.1.79.44:4464
+#EXTINF:-1 group-title=国内频道,安徽公共
+http://183.164.36.156:4022/rtp/238.1.79.43:4456
+#EXTINF:-1 group-title=国内频道,蚌埠新闻
+http://183.164.36.156:4022/rtp/238.1.78.180:7312
+#EXTINF:-1 group-title=国内频道,蚌埠生活
+http://183.164.36.156:4022/rtp/238.1.78.181:7320
 #EXTINF:-1 group-title=国内频道,咪咕直播
 http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221232657/1/index.m3u8?fmt=ts2hls
 #EXTINF:-1 group-title=国内频道,Y+
