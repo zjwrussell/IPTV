@@ -1,3 +1,4 @@
+name: dnsOveride
 dns:
   enable: true
   ipv6: false

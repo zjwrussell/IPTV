@@ -1,3 +1,4 @@
+name: AI Greynet Overide
 proxy-providers:
   ai_bonding:
     type: http
